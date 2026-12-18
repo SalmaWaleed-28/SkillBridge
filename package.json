@@ -1,0 +1,30 @@
+{
+  "name": "skillbridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild public/app.js --bundle --format=esm --outfile=public/app.bundle.js",
+    "start": "npm run build && node --env-file-if-exists=.env server.js",
+    "dev": "npm run build && NODE_ENV=development node --env-file-if-exists=.env server.js",
+    "backup": "node --env-file-if-exists=.env scripts/backup.mjs",
+    "pretest:integration": "npm run build",
+    "test:integration": "node tests/integration.mjs",
+    "test:vercel": "node tests/vercel-routing.mjs",
+    "test:postgres": "node --env-file-if-exists=.env tests/postgres-integration.mjs",
+    "migrate:postgres": "node --env-file-if-exists=.env scripts/migrate-postgres.mjs",
+    "import:postgres": "node --env-file-if-exists=.env scripts/import-sqlite-to-postgres.mjs"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {
+    "@vercel/blob": "^3.0.0",
+    "bcryptjs": "^3.0.3",
+    "pdfjs-dist": "^6.5.438",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

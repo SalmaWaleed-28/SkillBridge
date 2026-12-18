@@ -1,0 +1,16 @@
+.env
+.env.local
+.env.production
+.env.preview
+data/
+private_uploads/
+backups/
+docs/
+*.docx
+*.pdf
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.bak
+node_modules/
+.git/

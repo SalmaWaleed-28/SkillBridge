@@ -1,0 +1,41 @@
+# Environment files and credentials
+.env*
+!.env.example
+!.env.*.example
+.vercel/.env.*
+.npmrc
+
+# Local platform state and generated files
+.vercel/
+.railway/
+node_modules/
+public/app.bundle.js
+coverage/
+dist/
+build/
+.DS_Store
+*.log
+
+# Databases, backups, and private user files
+/data/
+/private_uploads/
+/storage/
+/backups/
+*.sqlite
+*.sqlite-*
+*.db
+*.dump
+*.bak
+
+# Keys and local certificates
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Original course submissions and source documents contain student information
+/CSE251-Project-Bonus.docx
+/final saved PM1 Skillbridge project.pdf
+/SkillBridge___CSE251_Project_Proposal__Team_Nexora_.docx
